@@ -1,0 +1,772 @@
+[
+  {
+    "id": 0,
+    "name": "Gulab Jamun",
+    "portion": "2 pieces",
+    "price": 74,
+    "category": "Sweets"
+  },
+  {
+    "id": 1,
+    "name": "Rasagulla",
+    "portion": "2 pieces",
+    "price": 84,
+    "category": "Sweets"
+  },
+  {
+    "id": 2,
+    "name": "Idli",
+    "portion": "3 pieces",
+    "price": 89,
+    "category": "Tiffin"
+  },
+  {
+    "id": 3,
+    "name": "Ghee Sambar Idli",
+    "portion": "2 pieces",
+    "price": 129,
+    "category": "Tiffin"
+  },
+  {
+    "id": 4,
+    "name": "Ghee Podi Idli",
+    "portion": "2 pieces",
+    "price": 129,
+    "category": "Tiffin"
+  },
+  {
+    "id": 5,
+    "name": "Mini Ghee Sambar Idli",
+    "portion": "14 pieces",
+    "price": 149,
+    "category": "Tiffin"
+  },
+  {
+    "id": 6,
+    "name": "Medhu Vadai",
+    "portion": "1 piece",
+    "price": 45,
+    "category": "Tiffin"
+  },
+  {
+    "id": 7,
+    "name": "Thayir Vadai",
+    "portion": "1 piece",
+    "price": 109,
+    "category": "Tiffin"
+  },
+  {
+    "id": 8,
+    "name": "Plain Dosa",
+    "portion": "2 pieces",
+    "price": 199,
+    "category": "Tiffin"
+  },
+  {
+    "id": 9,
+    "name": "Ghee Podi Dosa",
+    "portion": "1 piece",
+    "price": 149,
+    "category": "Tiffin"
+  },
+  {
+    "id": 10,
+    "name": "Onion Uttapam",
+    "portion": "1 piece",
+    "price": 129,
+    "category": "Tiffin"
+  },
+  {
+    "id": 11,
+    "name": "Egg Dosa",
+    "portion": "1 piece",
+    "price": 139,
+    "category": "Tiffin"
+  },
+  {
+    "id": 12,
+    "name": "Andhra Ghee Kara Dosa",
+    "portion": "2 pieces",
+    "price": 149,
+    "category": "Tiffin"
+  },
+  {
+    "id": 13,
+    "name": "Mini Tiffin",
+    "portion": "Tiffin",
+    "price": 179,
+    "category": "Tiffin"
+  },
+  {
+    "id": 14,
+    "name": "Andhra MLA Pesarattu",
+    "portion": "2 pieces",
+    "price": 149,
+    "category": "Tiffin"
+  },
+  {
+    "id": 15,
+    "name": "Upma",
+    "portion": "Tiffin",
+    "price": 76,
+    "category": "Tiffin"
+  },
+  {
+    "id": 16,
+    "name": "Mini Meals",
+    "portion": "Lunch",
+    "price": 189,
+    "category": "Lunch"
+  },
+  {
+    "id": 17,
+    "name": "Veg Dum Biriyani",
+    "portion": "Lunch",
+    "price": 199,
+    "category": "Lunch"
+  },
+  {
+    "id": 18,
+    "name": "Sambar Rice + Potato Fry",
+    "portion": "Lunch",
+    "price": 134,
+    "category": "Lunch"
+  },
+  {
+    "id": 19,
+    "name": "Curd Rice + Potato Fry",
+    "portion": "Lunch",
+    "price": 134,
+    "category": "Lunch"
+  },
+  {
+    "id": 20,
+    "name": "Lemon Rice + Potato Fry",
+    "portion": "Lunch",
+    "price": 134,
+    "category": "Lunch"
+  },
+  {
+    "id": 21,
+    "name": "Sunday Special Chicken Biriyani",
+    "portion": "Lunch",
+    "price": 179,
+    "category": "Lunch"
+  },
+  {
+    "id": 22,
+    "name": "Veg Kichidi",
+    "portion": "Lunch",
+    "price": 89,
+    "category": "Lunch"
+  },
+  {
+    "id": 23,
+    "name": "Pongal",
+    "portion": "Lunch",
+    "price": 89,
+    "category": "Lunch"
+  },
+  {
+    "id": 24,
+    "name": "White Rice",
+    "portion": "500 g",
+    "price": 95,
+    "category": "Lunch"
+  },
+  {
+    "id": 25,
+    "name": "Sambar",
+    "portion": "250 ml",
+    "price": 95,
+    "category": "Lunch"
+  },
+  {
+    "id": 26,
+    "name": "Vatha Kuzhambu",
+    "portion": "250 g",
+    "price": 95,
+    "category": "Lunch"
+  },
+  {
+    "id": 27,
+    "name": "Rasam Rice",
+    "portion": "Lunch",
+    "price": 84,
+    "category": "Lunch"
+  },
+  {
+    "id": 28,
+    "name": "Tamarind Rice",
+    "portion": "Lunch",
+    "price": 95,
+    "category": "Lunch"
+  },
+  {
+    "id": 29,
+    "name": "French Fries",
+    "portion": "Snacks",
+    "price": 119,
+    "category": "Snacks"
+  },
+  {
+    "id": 30,
+    "name": "Chicken Nuggets",
+    "portion": "5 pieces",
+    "price": 144,
+    "category": "Snacks"
+  },
+  {
+    "id": 31,
+    "name": "Veg Nuggets",
+    "portion": "Snacks",
+    "price": 129,
+    "category": "Snacks"
+  },
+  {
+    "id": 32,
+    "name": "Masala Maggi",
+    "portion": "Snacks",
+    "price": 124,
+    "category": "Snacks"
+  },
+  {
+    "id": 33,
+    "name": "Bread Bajji",
+    "portion": "4 pieces",
+    "price": 149,
+    "category": "Snacks"
+  },
+  {
+    "id": 34,
+    "name": "Classic Blue Lemon Mojito",
+    "portion": "Snacks",
+    "price": 144,
+    "category": "Snacks"
+  },
+  {
+    "id": 35,
+    "name": "Mint Lemon Mojito",
+    "portion": "Snacks",
+    "price": 129,
+    "category": "Snacks"
+  },
+  {
+    "id": 36,
+    "name": "Nannari Lemon Sarbath",
+    "portion": "Snacks",
+    "price": 119,
+    "category": "Snacks"
+  },
+  {
+    "id": 37,
+    "name": "Bread Omelet",
+    "portion": "Snacks",
+    "price": 89,
+    "category": "Snacks"
+  },
+  {
+    "id": 38,
+    "name": "Chocolate Peanut Butter Toast",
+    "portion": "2 pieces",
+    "price": 99,
+    "category": "Snacks"
+  },
+  {
+    "id": 39,
+    "name": "Dry Fruit Overnight Oats",
+    "portion": "Snacks",
+    "price": 199,
+    "category": "Snacks"
+  },
+  {
+    "id": 40,
+    "name": "Bun Butter Jam",
+    "portion": "Snacks",
+    "price": 74,
+    "category": "Snacks"
+  },
+  {
+    "id": 41,
+    "name": "Veg Sandwich",
+    "portion": "Snacks",
+    "price": 109,
+    "category": "Snacks"
+  },
+  {
+    "id": 42,
+    "name": "Cheese Omelet",
+    "portion": "Snacks",
+    "price": 109,
+    "category": "Snacks"
+  },
+  {
+    "id": 43,
+    "name": "Cheese Maggi",
+    "portion": "Snacks",
+    "price": 109,
+    "category": "Snacks"
+  },
+  {
+    "id": 44,
+    "name": "White Sauce Pasta",
+    "portion": "Snacks",
+    "price": 129,
+    "category": "Snacks"
+  },
+  {
+    "id": 45,
+    "name": "Wheat Maggi",
+    "portion": "Snacks",
+    "price": 119,
+    "category": "Snacks"
+  },
+  {
+    "id": 46,
+    "name": "Lemon Juice",
+    "portion": "Snacks",
+    "price": 79,
+    "category": "Snacks"
+  },
+  {
+    "id": 47,
+    "name": "Rose Milk",
+    "portion": "Snacks",
+    "price": 89,
+    "category": "Snacks"
+  },
+  {
+    "id": 48,
+    "name": "Badam Kheer",
+    "portion": "Snacks",
+    "price": 149,
+    "category": "Snacks"
+  },
+  {
+    "id": 49,
+    "name": "Semmiya Dry Fruit Payasam",
+    "portion": "Snacks",
+    "price": 149,
+    "category": "Snacks"
+  },
+  {
+    "id": 50,
+    "name": "Andhra Pulipangaram (with chutney)",
+    "portion": "6 pieces",
+    "price": 89,
+    "category": "Snacks"
+  },
+  {
+    "id": 51,
+    "name": "Kuli Paniyaram",
+    "portion": "5 pieces",
+    "price": 85,
+    "category": "Snacks"
+  },
+  {
+    "id": 52,
+    "name": "Sweet Kuli Paniyaram",
+    "portion": "5 pieces",
+    "price": 85,
+    "category": "Snacks"
+  },
+  {
+    "id": 53,
+    "name": "Fruits and Dry Nuts Custard",
+    "portion": "Snacks",
+    "price": 149,
+    "category": "Snacks"
+  },
+  {
+    "id": 54,
+    "name": "Chapati Veg Paya",
+    "portion": "4 pieces",
+    "price": 199,
+    "category": "Dinner"
+  },
+  {
+    "id": 55,
+    "name": "Idhiyappam + Veg Paya",
+    "portion": "4 pieces",
+    "price": 159,
+    "category": "Dinner"
+  },
+  {
+    "id": 56,
+    "name": "Poori Masala",
+    "portion": "2 pieces",
+    "price": 84,
+    "category": "Dinner"
+  },
+  {
+    "id": 57,
+    "name": "Chapati + Panner Butter Masala",
+    "portion": "4 chapatis",
+    "price": 249,
+    "category": "Dinner"
+  },
+  {
+    "id": 58,
+    "name": "Veg Biriyani",
+    "portion": "Serves 4 persons",
+    "price": 999,
+    "category": "Biriyani"
+  },
+  {
+    "id": 59,
+    "name": "Chicken Biriyani Bucket",
+    "portion": "1 kg",
+    "price": 1399,
+    "category": "Biriyani"
+  },
+  {
+    "id": 60,
+    "name": "Mutton Biriyani Bucket",
+    "portion": "1 kg",
+    "price": 2600,
+    "category": "Biriyani"
+  },
+  {
+    "id": 61,
+    "name": "Boiled Egg",
+    "portion": "2 pieces",
+    "price": 54,
+    "category": "Biriyani"
+  },
+  {
+    "id": 62,
+    "name": "Egg Fry",
+    "portion": "2 pieces",
+    "price": 74,
+    "category": "Biriyani"
+  },
+  {
+    "id": 63,
+    "name": "Egg Gravy",
+    "portion": "Biriyani",
+    "price": 110,
+    "category": "Biriyani"
+  },
+  {
+    "id": 64,
+    "name": "Small Family Bucket Chicken Briyani",
+    "portion": "Serves 4 persons",
+    "price": 1299,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 65,
+    "name": "Medium Family Bucket Chicken Briyani",
+    "portion": "Serves 6 persons",
+    "price": 1649,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 66,
+    "name": "Chicken 65",
+    "portion": "6 pieces",
+    "price": 189,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 67,
+    "name": "Crispy Chicken Fry",
+    "portion": "6 pieces",
+    "price": 239,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 68,
+    "name": "Chicken Gravy",
+    "portion": "250 g",
+    "price": 199,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 69,
+    "name": "Wheat Chapati + Veg Paya",
+    "portion": "10 pieces",
+    "price": 429,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 70,
+    "name": "Wheat Chapati + Attu Kaal Paya",
+    "portion": "10 pieces",
+    "price": 679,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 71,
+    "name": "Rava Idli + Attu Kaal Paya",
+    "portion": "10 pieces",
+    "price": 599,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 72,
+    "name": "Poori + Potato Subji",
+    "portion": "10 pieces",
+    "price": 379,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 73,
+    "name": "Idiyappam + Veg Paya",
+    "portion": "10 pieces",
+    "price": 299,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 74,
+    "name": "Idly + Chutney + Sambar",
+    "portion": "10 pieces",
+    "price": 319,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 75,
+    "name": "Kichadi + Chutney",
+    "portion": "Serves 4 persons",
+    "price": 239,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 76,
+    "name": "Upma + Chutney",
+    "portion": "Serves 4 persons",
+    "price": 199,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 77,
+    "name": "Andhara Pulpan Karai with Kara Chutney",
+    "portion": "Pre-Booking Specials",
+    "price": 79,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 78,
+    "name": "Small Dosa + Chutney + Sambar",
+    "portion": "8 pieces",
+    "price": 399,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 79,
+    "name": "Dosa + Attu Kaal Paya",
+    "portion": "8 pieces",
+    "price": 699,
+    "category": "Pre-Booking Specials"
+  },
+  {
+    "id": 80,
+    "name": "Andhra Chicken Curry",
+    "portion": "Non-Veg Specials",
+    "price": 350,
+    "category": "Non-Veg Specials"
+  },
+  {
+    "id": 81,
+    "name": "Pepper Prawn Fry",
+    "portion": "Non-Veg Specials",
+    "price": 550,
+    "category": "Non-Veg Specials"
+  },
+  {
+    "id": 82,
+    "name": "Chicken 65",
+    "portion": "Non-Veg Specials",
+    "price": 350,
+    "category": "Non-Veg Specials"
+  },
+  {
+    "id": 83,
+    "name": "Murungai Keerai Soup",
+    "portion": "Soup",
+    "price": 95,
+    "category": "Soup"
+  },
+  {
+    "id": 84,
+    "name": "Mudavattukal Soup",
+    "portion": "Soup",
+    "price": 95,
+    "category": "Soup"
+  },
+  {
+    "id": 85,
+    "name": "ABC Juice + 1 Egg",
+    "portion": "Healthy & Protein",
+    "price": 114,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 86,
+    "name": "ABC Juice + 4 Eggs",
+    "portion": "Healthy & Protein",
+    "price": 195,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 87,
+    "name": "Peanut Butter Sandwich Bread + 4 Eggs",
+    "portion": "Healthy & Protein",
+    "price": 199,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 88,
+    "name": "Protein Peanut Butter Dry Fruits Overnight Oats",
+    "portion": "Healthy & Protein",
+    "price": 249,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 89,
+    "name": "Protein Dry Fruit Overnight Oats",
+    "portion": "Healthy & Protein",
+    "price": 249,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 90,
+    "name": "Protein Rich Brown Rice Dry Fruit Cake",
+    "portion": "Healthy & Protein",
+    "price": 249,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 91,
+    "name": "High Protein Chocolate Oats",
+    "portion": "Healthy & Protein",
+    "price": 249,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 92,
+    "name": "Karela / Pavakkai Juice",
+    "portion": "Beverages",
+    "price": 99,
+    "category": "Beverages"
+  },
+  {
+    "id": 93,
+    "name": "Venpoosani Juice",
+    "portion": "Beverages",
+    "price": 99,
+    "category": "Beverages"
+  },
+  {
+    "id": 94,
+    "name": "4 Boiled Eggs",
+    "portion": "4 pieces",
+    "price": 119,
+    "category": "Healthy & Protein"
+  },
+  {
+    "id": 95,
+    "name": "Nellore Kovaikai Pepper Thoku",
+    "portion": "Lunch",
+    "price": 110,
+    "category": "Lunch"
+  },
+  {
+    "id": 96,
+    "name": "Fruits Salad",
+    "portion": "Salads",
+    "price": 119,
+    "category": "Salads"
+  },
+  {
+    "id": 97,
+    "name": "Veg Salad",
+    "portion": "Salads",
+    "price": 89,
+    "category": "Salads"
+  },
+  {
+    "id": 98,
+    "name": "Jeera Rice",
+    "portion": "Lunch",
+    "price": 119,
+    "category": "Lunch"
+  },
+  {
+    "id": 99,
+    "name": "Brown Sugar Lassi",
+    "portion": "Beverages",
+    "price": 99,
+    "category": "Beverages"
+  },
+  {
+    "id": 100,
+    "name": "Masala Buttermilk",
+    "portion": "Beverages",
+    "price": 69,
+    "category": "Beverages"
+  },
+  {
+    "id": 101,
+    "name": "Osamaniya Bakery Biscuits",
+    "portion": "100 g",
+    "price": 99,
+    "category": "Snacks"
+  },
+  {
+    "id": 102,
+    "name": "Homemade Butter Biscuits",
+    "portion": "100 g",
+    "price": 69,
+    "category": "Snacks"
+  },
+  {
+    "id": 103,
+    "name": "Nuts Chocolate Syrup Brownie",
+    "portion": "Sweets",
+    "price": 89,
+    "category": "Sweets"
+  },
+  {
+    "id": 104,
+    "name": "Coconut Milk",
+    "portion": "300 ml",
+    "price": 119,
+    "category": "Beverages"
+  },
+  {
+    "id": 105,
+    "name": "Veg Samosa",
+    "portion": "2 pieces",
+    "price": 79,
+    "category": "Snacks"
+  },
+  {
+    "id": 106,
+    "name": "Combo Jeera Rice + Palak Paneer",
+    "portion": "Combos",
+    "price": 299,
+    "category": "Combos"
+  },
+  {
+    "id": 107,
+    "name": "Combo Jeera Rice + Dal Fry",
+    "portion": "Combos",
+    "price": 249,
+    "category": "Combos"
+  },
+  {
+    "id": 108,
+    "name": "Plain Palak Paneer",
+    "portion": "Lunch",
+    "price": 299,
+    "category": "Lunch"
+  },
+  {
+    "id": 109,
+    "name": "Combo 4 Chapati + Dal Fry",
+    "portion": "Combos",
+    "price": 199,
+    "category": "Combos"
+  }
+]
